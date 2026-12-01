@@ -1,0 +1,6 @@
+.env
+var/data/
+/var/demo/
+/var/exercises/
+/var/web-preview/
+*.tmp

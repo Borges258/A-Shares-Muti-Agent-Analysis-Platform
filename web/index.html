@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="多Agent股票智能交易系统，本地研究与风险观察工作台">
+  <title>多Agent股票智能交易系统 · 智能工作台</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要内容</a>
+  <header class="global-header">
+    <a href="#workbench" class="brand" aria-label="多Agent股票智能交易系统，返回智能工作台" title="多Agent股票智能交易系统"><span class="brand-mark">研</span><span>智研<span class="brand-light"> · 多Agent股票</span></span></a>
+    <div class="index-ticker" aria-label="大盘指数行情"><span>上证指数 <b>—</b></span><span>深证成指 <b>—</b></span><span>创业板指 <b>—</b></span></div>
+    <div class="global-search"><span aria-hidden="true">⌕</span><input id="search" aria-label="搜索股票代码、名称或拼音首字母" placeholder="搜索股票 / 代码 / 首字母" autocomplete="off"><kbd>⌘ / Ctrl K</kbd><div id="search-results" class="search-results" hidden></div></div>
+    <div class="header-actions">
+      <button class="mode-pill" data-action="mode"><span class="dot amber"></span>模拟观察模式 <span aria-hidden="true">⌄</span></button>
+      <span class="connection"><span class="dot gray"></span>券商未连接</span>
+      <span class="ai-state" id="ai-state"><span class="dot purple"></span>7位本地专家待命</span>
+      <button class="icon-button" data-action="theme" aria-label="切换护眼暗黑模式" title="切换主题">◐</button>
+      <button class="icon-button notification" data-action="alerts" aria-label="查看风险通知"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><i hidden></i></button>
+    </div>
+  </header>
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-caption">投资工作空间</div>
+    <nav aria-label="主导航" id="navigation"></nav>
+    <div class="sidebar-bottom"><div class="safety-mark">◇ <span>独立风控 · 七道检查</span></div><p>让每一次决策<br>都有据可循</p><button class="collapse-button" data-action="collapse" aria-label="折叠或展开导航">☰ <span>收起导航</span></button></div>
+  </aside>
+  <main id="main" tabindex="-1"><div class="loading-screen"><span class="spinner"></span><h1>正在读取本地研究资料</h1><p>整理行情、专家意见与风险检查，不会发起外部请求。</p><p>若长时间没有变化，请重新打开；更新后仍无法加载时，请重启本地网页服务。</p><form action="/" method="get"><button type="submit">重新打开工作台</button></form><noscript><p>请启用浏览器脚本后重新打开工作台。</p></noscript></div></main>
+  <footer class="global-footer"><span><span class="dot amber"></span> 投研观察 · 行情以标注时间为准 · 不执行交易</span><span id="footer-time">正在核对资料时间</span><button data-action="preferences">显示偏好</button></footer>
+  <div id="overlay" class="overlay" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

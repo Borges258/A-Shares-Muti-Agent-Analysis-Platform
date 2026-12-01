@@ -1,0 +1,33 @@
+{
+  "name": "a-share-multi-agent-trading-system",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node scripts/local_app.js",
+    "web": "node scripts/web_app.js",
+    "demo": "node scripts/local_app.js demo",
+    "exercise:paper": "node scripts/paper_drill.js",
+    "status": "node scripts/local_app.js status",
+    "research:offline": "node scripts/local_app.js run",
+    "replay": "node scripts/local_app.js replay",
+    "setup": "node scripts/setup_local.js",
+    "probe:eastmoney": "node scripts/probe_eastmoney.js",
+    "collect": "node scripts/collect_symbol.js",
+    "collect:news": "node scripts/collect_news.js",
+    "collect:market": "node scripts/collect_market.js",
+    "source:health": "node scripts/source_health.js",
+    "archive:documents": "node scripts/archive_official_documents.js",
+    "research:cycle": "node scripts/run_research_cycle.js",
+    "analyze:financials": "node scripts/analyze_financials.js",
+    "reconcile:financials": "node scripts/reconcile_financials.js",
+    "reconcile:financials:batch": "node scripts/reconcile_financials_batch.js",
+    "verify:disclosures": "node scripts/verify_disclosure_content.js",
+    "analyze:symbol": "node scripts/analyze_symbol.js",
+    "llm:status": "node scripts/llm_status.js",
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "check": "node scripts/check_syntax.js && npm test"
+  }
+}
